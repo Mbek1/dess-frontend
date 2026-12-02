@@ -352,6 +352,10 @@ function scrollToSection(id: string) {
   transform: perspective(1000px) translateY(-5px) rotateX(0.7deg);
 }
 
+:deep(.hero .text-success) {
+  color: var(--dess-teal-300) !important;
+}
+
 :deep(.hero .col-lg-5 img) {
   filter: drop-shadow(0 24px 34px rgba(2, 13, 27, 0.3));
 }
