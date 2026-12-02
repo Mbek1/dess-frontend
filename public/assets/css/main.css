@@ -27,6 +27,19 @@
   --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
 
+.btn-success {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: #0b5f59;
+  --bs-btn-border-color: #0b5f59;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #084b46;
+  --bs-btn-hover-border-color: #084b46;
+  --bs-btn-focus-shadow-rgb: 11, 95, 89;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-bg: #084b46;
+  --bs-btn-active-border-color: #084b46;
+}
+
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
 :root {
   --nav-color: #ffffff;  /* The default color of the main navmenu links */
