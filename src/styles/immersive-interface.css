@@ -661,3 +661,77 @@ html body .admin-content .panel-heading { border-color: rgba(132,185,224,.15); }
 html body .admin-content .admin-nav-item:focus-visible { outline-color: var(--dess-teal-300); }
 
 /* Add dimensional interaction to additional legacy panels */
+
+/* Ensure the immersive theme wins over scoped legacy page styles */
+html body .research-workspace .workspace-stats .stat-card {
+  border: 1px solid var(--dess-border) !important;
+  border-radius: 15px !important;
+  color: var(--dess-text) !important;
+  background: linear-gradient(145deg,#fff,#f5faff) !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .research-workspace .workspace-panel {
+  border: 1px solid var(--dess-border) !important;
+  border-radius: 18px !important;
+  background: linear-gradient(145deg,#fff,#f8fbff) !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .messages-page .message-workspace,
+html body .messages-page .message-sidebar,
+html body .messages-page .thread-header,
+html body .messages-page .contact-details,
+html body .messages-page .compose-body,
+html body .messages-page .reply-composer {
+  border-color: var(--dess-border) !important;
+  border-radius: 16px !important;
+  background: #fff !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .organizations-page .organization-card,
+html body .organizations-page .create-panel,
+html body .organizations-page .members-panel {
+  border: 1px solid var(--dess-border) !important;
+  border-radius: 16px !important;
+  color: var(--dess-text) !important;
+  background: linear-gradient(145deg,#fff,#f8fbff) !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .settings-page .settings-panel,
+html body .settings-page .summary-panel,
+html body .settings-page .session-dialog,
+html body .settings-page .session-record {
+  border-color: var(--dess-border) !important;
+  border-radius: 16px !important;
+  color: var(--dess-text) !important;
+  background: linear-gradient(145deg,#fff,#f9fbfe) !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .profile-page .profile-banner,
+html body .profile-page .profile-panel {
+  border-color: var(--dess-border) !important;
+  border-radius: 17px !important;
+  color: var(--dess-text) !important;
+  background: linear-gradient(145deg,#fff,#f8fbff) !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .archives-bg .archives-header,
+html body .archives-bg .archives-filters,
+html body .archives-bg .card,
+html body .case-details-bg .case-header,
+html body .case-tracking-bg .case-header,
+html body .case-tracking-bg .card {
+  border: 1px solid var(--dess-border) !important;
+  border-radius: 17px !important;
+  color: var(--dess-text) !important;
+  background: linear-gradient(145deg,#fff,#f8fbff) !important;
+  box-shadow: var(--dess-shadow-card) !important;
+}
+html body .admin-content .metric-panel,
+html body .admin-content .overview-panel,
+html body .admin-content .security-panel {
+  border: 1px solid rgba(132,185,224,.2) !important;
+  border-radius: 16px !important;
+  color: #e7f2ff !important;
+  background: linear-gradient(145deg,rgba(18,59,92,.96),rgba(7,28,53,.98)) !important;
+  box-shadow: 0 16px 34px rgba(0,0,0,.2) !important;
+}
