@@ -826,3 +826,19 @@ html[data-dess-theme="dark"] body .case-details-bg .table thead th { color:#a3b6
 html[data-dess-theme="dark"] body .case-tracking-bg .detail-item { border-color:#244258; background:#0d2438; }
 html[data-dess-theme="dark"] body .case-tracking-bg .detail-label { color:#a3b6c9; }
 html[data-dess-theme="dark"] body .case-tracking-bg .detail-value { color:#e5eef8; }
+
+
+/* Hide scrollbar chrome throughout the application without disabling scrolling.
+   Wheel, trackpad, keyboard, touch and programmatic scrolling remain available. */
+html,
+body,
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
