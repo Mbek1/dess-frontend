@@ -691,7 +691,7 @@ watch(() => route.path, () => {
 }
 
 .btn-success:hover {
-  background: linear-gradient(135deg, #0f8f86 0%, #0b706d 100%);
+  background: linear-gradient(135deg, #0b706d 0%, #084b46 100%);
 }
 
 .vr {
