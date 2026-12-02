@@ -5,7 +5,9 @@ import axios from 'axios'
 
 import App from './App.vue'
 import './styles/design-tokens.css'
+import './styles/immersive-interface.css'
 import router from './router'
+import { installDepthInteractions } from './utils/depthInteractions'
 import API_CONFIG from './config'
 
 const app = createApp(App)
@@ -79,6 +81,10 @@ app.use(createPinia())
 app.use(router)
 
 app.mount('#app')
+
+// Apply subtle pointer-responsive depth to shared dashboard surfaces.
+const removeDepthInteractions = installDepthInteractions()
+if (import.meta.hot) import.meta.hot.dispose(removeDepthInteractions)
 
 
 // Refresh short-lived access tokens transparently while the server-side
