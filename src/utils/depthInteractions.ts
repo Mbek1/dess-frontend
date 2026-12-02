@@ -32,6 +32,8 @@ const depthSurfaceSelector = [
   '.create-panel',
   '.members-panel',
   '.access-card',
+  '.auth-container',
+  '.admin-login-card',
   '.admin-content .card',
   '.admin-content .metric-card',
   '.admin-content .overview-card',
