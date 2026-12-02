@@ -250,13 +250,13 @@
   </div>
 </template>
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref } from 'vue';
+import { onBeforeMount, onBeforeUnmount, ref } from 'vue';
 import LoginModal from '../components/LoginModal.vue';
 
 const LANDING_STYLESHEET_ID = 'dess-landing-theme';
 let landingStylesheet: HTMLLinkElement | null = null;
 
-onMounted(() => {
+onBeforeMount(() => {
   const existing = document.getElementById(LANDING_STYLESHEET_ID) as HTMLLinkElement | null;
   if (existing) {
     landingStylesheet = existing;
