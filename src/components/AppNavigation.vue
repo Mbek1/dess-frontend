@@ -539,13 +539,13 @@ watch(() => route.path, () => {
 
 <style scoped>
 .navbar {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%) !important;
-  border-bottom: 2px solid #0f3460;
+  background: linear-gradient(135deg, var(--dess-navy-900) 0%, var(--dess-navy-950) 100%) !important;
+  border-bottom: 2px solid var(--dess-navy-800);
 }
 
 .navbar-brand {
   font-size: 1.5rem;
-  color: #00d4ff !important;
+  color: var(--dess-cyan-400) !important;
 }
 
 .navbar-brand i {
@@ -572,8 +572,8 @@ watch(() => route.path, () => {
 }
 
 .dropdown-menu {
-  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
-  border: 1px solid #0f3460;
+  background: linear-gradient(135deg, var(--dess-navy-900) 0%, var(--dess-navy-950) 100%);
+  border: 1px solid var(--dess-navy-800);
   border-radius: 0.75rem;
   min-width: 300px;
 }
@@ -681,17 +681,17 @@ watch(() => route.path, () => {
 
 .btn-outline-light:hover {
   background-color: rgba(0, 212, 255, 0.1);
-  border-color: #00d4ff;
+  border-color: var(--dess-cyan-400);
   color: #00d4ff;
 }
 
 .btn-success {
-  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  background: linear-gradient(135deg, var(--dess-teal-500) 0%, var(--dess-teal-600) 100%);
   border: none;
 }
 
 .btn-success:hover {
-  background: linear-gradient(135deg, #059669 0%, #047857 100%);
+  background: linear-gradient(135deg, #0f8f86 0%, #0b706d 100%);
 }
 
 .vr {
@@ -704,7 +704,7 @@ watch(() => route.path, () => {
 }
 
 .navbar-toggler:focus {
-  box-shadow: 0 0 0 0.25rem rgba(0, 212, 255, 0.25);
+  box-shadow: 0 0 0 0.25rem rgba(56, 189, 248, 0.25);
 }
 
 .badge {
@@ -724,7 +724,7 @@ watch(() => route.path, () => {
 }
 
 .text-success {
-  color: #10b981 !important;
+  color: var(--dess-teal-500) !important;
 }
 
 .text-warning {
