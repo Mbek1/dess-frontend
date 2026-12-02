@@ -735,3 +735,51 @@ html body .admin-content .security-panel {
   background: linear-gradient(145deg,rgba(18,59,92,.96),rgba(7,28,53,.98)) !important;
   box-shadow: 0 16px 34px rgba(0,0,0,.2) !important;
 }
+
+/* Authentication and secure entry points */
+html body .auth-bg,
+html body .admin-login-container {
+  background:
+    radial-gradient(circle at 16% 10%,rgba(56,189,248,.23),transparent 30%),
+    radial-gradient(circle at 90% 85%,rgba(20,184,166,.2),transparent 34%),
+    linear-gradient(135deg,#061a31,#0b2945 58%,#0a3b4b) !important;
+}
+html body .auth-container,
+html body .admin-login-card {
+  border: 1px solid rgba(190,220,244,.22) !important;
+  border-radius: 22px !important;
+  color: #eaf4ff !important;
+  background: linear-gradient(145deg,rgba(14,43,69,.96),rgba(7,28,53,.97)) !important;
+  box-shadow: 0 30px 90px rgba(0,0,0,.32), inset 0 1px 0 rgba(255,255,255,.08) !important;
+  backdrop-filter: blur(22px);
+}
+html body .admin-login-card .login-header h1,
+html body .admin-login-card .form-label { color: #eaf4ff !important; }
+html body .admin-login-card .text-muted,
+html body .admin-login-card .security-notice { color: #a9c1d8 !important; }
+html body .admin-login-card .form-control,
+html body .auth-container input:not([type=radio]) {
+  border-color: #315777 !important;
+  border-radius: 10px !important;
+  color: #f3f8ff !important;
+  background: rgba(3,19,36,.82) !important;
+}
+html body .admin-login-card .btn-primary,
+html body .auth-container .submit-button {
+  border: 1px solid rgba(94,234,212,.25) !important;
+  border-radius: 11px !important;
+  color: #fff !important;
+  background: linear-gradient(135deg,#0f8b81,#0b5f59) !important;
+  box-shadow: 0 9px 20px rgba(0,0,0,.17);
+}
+html body .auth-container .portal-button {
+  border-color: rgba(94,234,212,.2) !important;
+  border-radius: 13px !important;
+  background: linear-gradient(145deg,rgba(20,64,91,.95),rgba(8,39,65,.95)) !important;
+  box-shadow: 0 9px 22px rgba(0,0,0,.17);
+}
+html body .auth-container .portal-button:hover { border-color: var(--dess-teal-300) !important; transform: translateY(-3px); }
+html body .auth-container .eyebrow { color: var(--dess-teal-300) !important; }
+html body .auth-container .intro,
+html body .auth-container .switch-copy,
+html body .auth-container .helper { color: #abc1d6 !important; }
