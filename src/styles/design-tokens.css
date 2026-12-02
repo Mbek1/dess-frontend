@@ -24,6 +24,11 @@
   --dess-shadow-elevated: 0 18px 45px rgba(7, 28, 53, 0.15);
   --dess-radius-card: 16px;
   --dess-motion-fast: 160ms;
+  --bs-success: var(--dess-teal-600);
+  --bs-success-rgb: 15, 157, 145;
+  --bs-link-color: var(--dess-teal-600);
+  --bs-link-hover-color: #0b706d;
+  --bs-focus-ring-color: rgba(15, 157, 145, 0.25);
 }
 
 html[data-dess-theme="dark"] {
