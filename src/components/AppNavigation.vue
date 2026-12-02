@@ -561,14 +561,14 @@ watch(() => route.path, () => {
 }
 
 .nav-link:hover {
-  color: #00d4ff !important;
+  color: var(--dess-cyan-400) !important;
   background-color: rgba(0, 212, 255, 0.1);
 }
 
 .nav-link.active {
-  color: #00d4ff !important;
+  color: var(--dess-cyan-400) !important;
   background-color: rgba(0, 212, 255, 0.2);
-  border-bottom: 2px solid #00d4ff;
+  border-bottom: 2px solid var(--dess-cyan-400);
 }
 
 .dropdown-menu {
@@ -586,7 +586,7 @@ watch(() => route.path, () => {
 
 .notification-dropdown .dropdown-item {
   white-space: normal;
-  border-bottom: 1px solid #0f3460;
+  border-bottom: 1px solid var(--dess-navy-800);
   padding: 0.75rem;
 }
 
@@ -599,7 +599,7 @@ watch(() => route.path, () => {
   align-items: center;
   justify-content: space-between;
   padding: 0.7rem 0.8rem;
-  border-bottom: 1px solid #0f3460;
+  border-bottom: 1px solid var(--dess-navy-800);
   color: #e7f2ff;
   font-size: 0.78rem;
 }
@@ -616,7 +616,7 @@ watch(() => route.path, () => {
 .notification-menu-item {
   display: flex;
   align-items: stretch;
-  border-bottom: 1px solid #0f3460;
+  border-bottom: 1px solid var(--dess-navy-800);
 }
 
 .notification-open {
@@ -651,7 +651,7 @@ watch(() => route.path, () => {
 }
 
 .dropdown-header {
-  color: #00d4ff;
+  color: var(--dess-cyan-400);
   font-weight: 600;
 }
 
@@ -662,7 +662,7 @@ watch(() => route.path, () => {
 
 .dropdown-item:hover {
   background-color: rgba(0, 212, 255, 0.1);
-  color: #00d4ff;
+  color: var(--dess-cyan-400);
 }
 
 .dropdown-item.text-danger:hover {
@@ -671,7 +671,7 @@ watch(() => route.path, () => {
 }
 
 .dropdown-divider {
-  border-color: #0f3460;
+  border-color: var(--dess-navy-800);
 }
 
 .btn-outline-light {
@@ -682,7 +682,7 @@ watch(() => route.path, () => {
 .btn-outline-light:hover {
   background-color: rgba(0, 212, 255, 0.1);
   border-color: var(--dess-cyan-400);
-  color: #00d4ff;
+  color: var(--dess-cyan-400);
 }
 
 .btn-success {
@@ -696,11 +696,11 @@ watch(() => route.path, () => {
 
 .vr {
   height: 1.5rem;
-  background-color: #0f3460;
+  background-color: var(--dess-navy-800);
 }
 
 .navbar-toggler {
-  border-color: #00d4ff;
+  border-color: var(--dess-cyan-400);
 }
 
 .navbar-toggler:focus {
