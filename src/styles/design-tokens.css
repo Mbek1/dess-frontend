@@ -1,0 +1,70 @@
+/* DESS shared design tokens.
+   Component styles can consume these variables without sharing selectors. */
+html:root {
+  color-scheme: light;
+  --dess-font-sans: "Figtree", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+
+  --dess-navy-950: #071c35;
+  --dess-navy-900: #0b2540;
+  --dess-navy-800: #123b5c;
+  --dess-blue-600: #1676b8;
+  --dess-cyan-400: #38bdf8;
+  --dess-teal-600: #0b5f59;
+  --dess-teal-500: #0f766e;
+  --dess-teal-300: #5eead4;
+  --dess-teal-100: #d9f4f0;
+
+  --dess-page-bg: #f4f7fb;
+  --dess-surface: #ffffff;
+  --dess-text: #1b2b40;
+  --dess-muted: #64748b;
+  --dess-border: #dce5ef;
+  --dess-focus: #35b8b0;
+
+  --dess-shadow-card: 0 10px 28px rgba(7, 28, 53, 0.09);
+  --dess-shadow-elevated: 0 18px 45px rgba(7, 28, 53, 0.15);
+  --dess-radius-card: 16px;
+  --dess-motion-fast: 160ms;
+  --bs-success: var(--dess-teal-600);
+  --bs-success-rgb: 11, 95, 89;
+  --bs-link-color: var(--dess-teal-600);
+  --bs-link-hover-color: #0b706d;
+  --bs-focus-ring-color: rgba(11, 95, 89, 0.25);
+}
+
+html[data-dess-theme="dark"] {
+  color-scheme: dark;
+  --dess-page-bg: #071827;
+  --dess-surface: #0d2438;
+  --dess-text: #e7f0fa;
+  --dess-muted: #a3b6c9;
+  --dess-border: #1c3b56;
+  --dess-shadow-card: 0 10px 28px rgba(0, 0, 0, 0.22);
+  --dess-shadow-elevated: 0 18px 45px rgba(0, 0, 0, 0.3);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--dess-text);
+  background-color: var(--dess-page-bg);
+  font-family: var(--dess-font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

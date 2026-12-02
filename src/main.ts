@@ -4,6 +4,7 @@ import { createPinia } from 'pinia'
 import axios from 'axios'
 
 import App from './App.vue'
+import './styles/design-tokens.css'
 import router from './router'
 import API_CONFIG from './config'
 
