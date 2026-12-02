@@ -724,7 +724,7 @@ watch(() => route.path, () => {
 }
 
 .text-success {
-  color: var(--dess-teal-500) !important;
+  color: var(--dess-teal-300) !important;
 }
 
 .text-warning {
