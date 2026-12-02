@@ -33,7 +33,17 @@ const depthSurfaceSelector = [
   '.admin-content .metric-card',
   '.admin-content .overview-card',
   '.admin-content .report-card',
-  '.admin-content .data-panel'
+  '.admin-content .data-panel',
+  '.admin-content .metric-panel',
+  '.admin-content .overview-panel',
+  '.admin-content .security-panel',
+  '.archives-header',
+  '.archives-filters',
+  '.archives-table-wrapper',
+  '.case-header',
+  '.case-tracking-container',
+  '.evidence-modal',
+  '.evidence-preview-dialog'
 ].join(',');
 
 function closestDepthSurface(target: EventTarget | null): HTMLElement | null {
@@ -43,7 +53,7 @@ function closestDepthSurface(target: EventTarget | null): HTMLElement | null {
 
 export function installDepthInteractions(root: Document = document): () => void {
   const view = root.defaultView;
-  const reducedMotion = view?.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  const reducedMotion = view?.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches ?? false;
   if (reducedMotion) return () => undefined;
 
   const onPointerMove = (event: Event) => {
