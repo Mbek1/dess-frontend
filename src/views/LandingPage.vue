@@ -250,8 +250,31 @@
   </div>
 </template>
 <script setup lang="ts">
-import { ref } from 'vue';
+import { onBeforeUnmount, onMounted, ref } from 'vue';
 import LoginModal from '../components/LoginModal.vue';
+
+const LANDING_STYLESHEET_ID = 'dess-landing-theme';
+let landingStylesheet: HTMLLinkElement | null = null;
+
+onMounted(() => {
+  const existing = document.getElementById(LANDING_STYLESHEET_ID) as HTMLLinkElement | null;
+  if (existing) {
+    landingStylesheet = existing;
+    return;
+  }
+
+  const stylesheet = document.createElement('link');
+  stylesheet.id = LANDING_STYLESHEET_ID;
+  stylesheet.rel = 'stylesheet';
+  stylesheet.href = '/assets/css/main.css';
+  document.head.appendChild(stylesheet);
+  landingStylesheet = stylesheet;
+});
+
+onBeforeUnmount(() => {
+  landingStylesheet?.remove();
+  landingStylesheet = null;
+});
 
 const features = [
   { icon: 'bi bi-search', title: 'Case Search & Discovery' },
