@@ -783,3 +783,46 @@ html body .auth-container .eyebrow { color: var(--dess-teal-300) !important; }
 html body .auth-container .intro,
 html body .auth-container .switch-copy,
 html body .auth-container .helper { color: #abc1d6 !important; }
+
+html[data-dess-theme="dark"] body .research-workspace .workspace-panel,
+html[data-dess-theme="dark"] body .research-workspace .workspace-stats .stat-card {
+  border-color: #244258 !important;
+  color: #e5eef8 !important;
+  background: linear-gradient(145deg,#102a42,#0b2034) !important;
+  box-shadow: 0 14px 34px rgba(0,0,0,.22) !important;
+}
+html[data-dess-theme="dark"] body .research-workspace :is(.panel-heading h2,.case-row h3,.saved-row h3,.note-card h3) { color: #e8f3ff !important; }
+html[data-dess-theme="dark"] body .research-workspace .workspace-tabs button {
+  border-color: #244258 !important; color: #b3c7d9 !important; background: #0d2438 !important;
+}
+html[data-dess-theme="dark"] body .research-workspace .workspace-tabs button.active {
+  border-color: #276e73 !important; color: #8de4dc !important; background: #123b4a !important;
+}
+html[data-dess-theme="dark"] body .archives-bg,
+html[data-dess-theme="dark"] body .case-details-bg,
+html[data-dess-theme="dark"] body .case-tracking-bg {
+  color: #e5eef8 !important;
+  background: radial-gradient(ellipse at 85% 0%,rgba(22,118,184,.12),transparent 34%),#071827 !important;
+}
+html[data-dess-theme="dark"] body .archives-bg .archives-header,
+html[data-dess-theme="dark"] body .archives-bg .archives-filters,
+html[data-dess-theme="dark"] body .archives-bg .card,
+html[data-dess-theme="dark"] body .case-details-bg .case-header,
+html[data-dess-theme="dark"] body .case-tracking-bg .case-header,
+html[data-dess-theme="dark"] body .case-tracking-bg .card {
+  border-color: #244258 !important;
+  color: #e5eef8 !important;
+  background: linear-gradient(145deg,#102a42,#0b2034) !important;
+  box-shadow: 0 14px 34px rgba(0,0,0,.22) !important;
+}
+html[data-dess-theme="dark"] body .archives-bg .table,
+html[data-dess-theme="dark"] body .case-details-bg .table {
+  --bs-table-color: #d6e5f4;
+  --bs-table-bg: #0d2438;
+  --bs-table-border-color: #244258;
+}
+html[data-dess-theme="dark"] body .archives-bg .table thead th,
+html[data-dess-theme="dark"] body .case-details-bg .table thead th { color:#a3b6c9; background:#0b2034; }
+html[data-dess-theme="dark"] body .case-tracking-bg .detail-item { border-color:#244258; background:#0d2438; }
+html[data-dess-theme="dark"] body .case-tracking-bg .detail-label { color:#a3b6c9; }
+html[data-dess-theme="dark"] body .case-tracking-bg .detail-value { color:#e5eef8; }
