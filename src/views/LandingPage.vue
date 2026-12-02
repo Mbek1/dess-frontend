@@ -313,7 +313,69 @@ function scrollToSection(id: string) {
 </script>
 
 <style scoped>
-.landing-brand-logo { display: block; width: 205px; max-width: 42vw; height: 54px; object-fit: contain; object-position: left center; }
-.footer-brand-logo { display: inline-block; width: 190px; max-width: 70vw; height: 48px; object-fit: contain; }
-@media (max-width: 575px) { .landing-brand-logo { width: 165px; height: 45px; } }
+.landing-brand-logo {
+  display: block;
+  width: 205px;
+  max-width: 42vw;
+  height: 54px;
+  object-fit: contain;
+  object-position: left center;
+}
+
+.footer-brand-logo {
+  display: inline-block;
+  width: 190px;
+  max-width: 70vw;
+  height: 48px;
+  object-fit: contain;
+}
+
+:deep(.about .border.rounded-3),
+:deep(.features .border.rounded-3),
+:deep(#audience article),
+:deep(#how-it-works article) {
+  border-color: rgba(18, 59, 92, 0.12) !important;
+  box-shadow: 0 12px 30px rgba(7, 28, 53, 0.07);
+  transition:
+    transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 220ms ease,
+    border-color 220ms ease;
+  transform-style: preserve-3d;
+}
+
+:deep(.about .border.rounded-3:hover),
+:deep(.features .border.rounded-3:hover),
+:deep(#audience article:hover),
+:deep(#how-it-works article:hover) {
+  border-color: rgba(15, 157, 145, 0.32) !important;
+  box-shadow: 0 20px 42px rgba(7, 28, 53, 0.13);
+  transform: perspective(1000px) translateY(-5px) rotateX(0.7deg);
+}
+
+:deep(.hero .col-lg-5 img) {
+  filter: drop-shadow(0 24px 34px rgba(2, 13, 27, 0.3));
+}
+
+@media (max-width: 767.98px) {
+  :deep(.about .border.rounded-3:hover),
+  :deep(.features .border.rounded-3:hover),
+  :deep(#audience article:hover),
+  :deep(#how-it-works article:hover) {
+    transform: translateY(-2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :deep(.about .border.rounded-3),
+  :deep(.features .border.rounded-3),
+  :deep(#audience article),
+  :deep(#how-it-works article) {
+    transition: none;
+    transform: none;
+  }
+}
+
+@media (max-width: 575px) {
+  .landing-brand-logo { width: 165px; height: 45px; }
+}
 </style>
