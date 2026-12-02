@@ -580,3 +580,84 @@ html[data-dess-theme="dark"] body .organizations-page :is(.description,.subtitle
     will-change: auto !important;
   }
 }
+
+/* Archives, case details and tracking pages */
+html body .archives-bg,
+html body .case-details-bg,
+html body .case-tracking-bg {
+  min-height: calc(100vh - 62px);
+  border-radius: 0;
+  color: var(--dess-text);
+  background:
+    radial-gradient(ellipse at 95% 0%,rgba(56,189,248,.09),transparent 32%),
+    var(--dess-page-bg) !important;
+  box-shadow: none !important;
+}
+html body .archives-bg .archives-header,
+html body .archives-bg .archives-filters,
+html body .archives-bg .card,
+html body .case-details-bg .case-header,
+html body .case-tracking-bg .case-header,
+html body .case-tracking-bg .card {
+  border: 1px solid var(--dess-border);
+  border-radius: 17px;
+  color: var(--dess-text);
+  background: linear-gradient(145deg,#fff,#f8fbff);
+  box-shadow: var(--dess-shadow-card);
+}
+html body .archives-bg .archives-header h1,
+html body .archives-bg .archives-header h2,
+html body .case-details-bg .case-header h1,
+html body .case-tracking-bg .case-header h1 { color: var(--dess-navy-950); }
+html body .archives-bg .table,
+html body .case-details-bg .table { --bs-table-color: var(--dess-text); --bs-table-bg: #fff; --bs-table-border-color: #e5edf4; }
+html body .archives-bg .table thead th,
+html body .case-details-bg .table thead th { color: #657b91; background: #f4f8fc; }
+html body .case-details-bg .case-workspace-tabs button {
+  border-color: var(--dess-border);
+  border-radius: 10px;
+  color: var(--dess-muted);
+  background: #fff;
+}
+html body .case-details-bg .case-workspace-tabs button.active {
+  border-color: #b7ded8;
+  color: var(--dess-teal-700);
+  background: #eaf8f6;
+}
+html body .case-details-bg .evidence-modal,
+html body .case-details-bg .evidence-preview-dialog {
+  border: 1px solid #d8e4ee;
+  border-radius: 20px;
+  box-shadow: 0 28px 80px rgba(7,28,53,.28);
+}
+html body .case-tracking-bg .detail-item { padding: 13px; border: 1px solid #e4ebf3; border-radius: 12px; background: #f9fbfe; }
+html body .case-tracking-bg .detail-label { color: var(--dess-muted); }
+html body .case-tracking-bg .detail-value { color: var(--dess-navy-950); }
+
+/* Administration overview tiles and governance panels */
+html body .admin-content .metric-panel,
+html body .admin-content .overview-panel,
+html body .admin-content .security-panel {
+  border: 1px solid rgba(132,185,224,.2);
+  border-radius: 16px;
+  color: #e7f2ff;
+  background: linear-gradient(145deg,rgba(18,59,92,.96),rgba(7,28,53,.98));
+  box-shadow: 0 16px 34px rgba(0,0,0,.2);
+}
+html body .admin-content .metric-panel { min-height: 100px; padding: 17px; }
+html body .admin-content .metric-icon,
+html body .admin-content .panel-icon,
+html body .admin-content .security-stat-icon {
+  border-color: rgba(94,234,212,.2);
+  border-radius: 11px;
+  color: #7ee8dc;
+  background: linear-gradient(145deg,#174c70,#0d344e);
+  box-shadow: 0 7px 15px rgba(0,0,0,.17);
+}
+html body .admin-content .metric-copy strong { color: #f2f8ff; font-size: 1.55rem; }
+html body .admin-content .metric-copy small,
+html body .admin-content .metric-copy span { color: #afc7dc; }
+html body .admin-content .panel-heading { border-color: rgba(132,185,224,.15); }
+html body .admin-content .admin-nav-item:focus-visible { outline-color: var(--dess-teal-300); }
+
+/* Add dimensional interaction to additional legacy panels */
